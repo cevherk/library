@@ -1833,7 +1833,7 @@ const libraryData = [
         "publisher": "Can Yayınları",
         "ibrahimRead": "26.11.2026",
         "esraRead": "",
-        "notes": "Laciver Klasikler serisi"
+        "notes": "Lacivert Klasikler serisi"
     },
     {
         "title": "ÖLÜNÜN SIRRI",
