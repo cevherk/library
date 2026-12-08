@@ -1,0 +1,10 @@
+{
+    "name": "Our Digital Library · İbrahim & Esra",
+    "short_name": "Our Library",
+    "description": "A personal digital library of 470+ books curated by İbrahim and Esra.",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#f6f1e9",
+    "theme_color": "#b4532a",
+    "lang": "en"
+}

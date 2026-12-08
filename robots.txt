@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://library.cevher.net/sitemap.xml
+
+# LLM-friendly summary
+# https://library.cevher.net/llms.txt

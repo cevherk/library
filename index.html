@@ -4,14 +4,66 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Our Digital Library · İbrahim &amp; Esra</title>
-    <meta name="description" content="A personal library of 470+ books — searchable, filterable and full of reading insights, curated by İbrahim and Esra.">
+    <meta name="description" content="Explore İbrahim &amp; Esra's personal digital library of 470+ books — searchable Turkish &amp; world literature catalogue with reading dates, notes, and yearly insights.">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+    <meta name="author" content="İbrahim Cevher Kabadayı, Esra">
     <meta name="theme-color" content="#f6f1e9" media="(prefers-color-scheme: light)">
     <meta name="theme-color" content="#14110f" media="(prefers-color-scheme: dark)">
-    <meta property="og:title" content="Our Digital Library">
-    <meta property="og:description" content="A shared journey through pages — İbrahim &amp; Esra's personal library.">
+    <link rel="canonical" href="https://library.cevher.net/">
+    <link rel="manifest" href="site.webmanifest">
+
+    <!-- Open Graph -->
+    <meta property="og:site_name" content="Our Digital Library">
+    <meta property="og:title" content="Our Digital Library · İbrahim &amp; Esra">
+    <meta property="og:description" content="A shared journey through 470+ books — searchable personal bookshelf with reading history, notes, and insights.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://library.cevher.net/">
-    <link rel="canonical" href="https://library.cevher.net/">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="tr_TR">
+    <meta property="og:image" content="https://library.cevher.net/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Our Digital Library — 470 books, two readers, one shelf">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Our Digital Library · İbrahim &amp; Esra">
+    <meta name="twitter:description" content="A shared journey through 470+ books — searchable personal bookshelf with reading history, notes, and insights.">
+    <meta name="twitter:image" content="https://library.cevher.net/og-image.png">
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@graph": [
+                {
+                    "@type": "WebSite",
+                    "@id": "https://library.cevher.net/#website",
+                    "url": "https://library.cevher.net/",
+                    "name": "Our Digital Library",
+                    "description": "A personal digital library of 470+ books curated by İbrahim and Esra.",
+                    "inLanguage": ["en", "tr"],
+                    "author": [
+                        { "@type": "Person", "name": "İbrahim Cevher Kabadayı" },
+                        { "@type": "Person", "name": "Esra" }
+                    ],
+                    "potentialAction": {
+                        "@type": "SearchAction",
+                        "target": "https://library.cevher.net/?q={search_term_string}",
+                        "query-input": "required name=search_term_string"
+                    }
+                },
+                {
+                    "@type": "CollectionPage",
+                    "@id": "https://library.cevher.net/#webpage",
+                    "url": "https://library.cevher.net/",
+                    "name": "Our Digital Library · İbrahim & Esra",
+                    "isPartOf": { "@id": "https://library.cevher.net/#website" },
+                    "description": "Searchable personal bookshelf of 470+ Turkish and world literature books with reading dates, notes, and yearly insights."
+                }
+            ]
+        }
+    </script>
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23b4532a'/%3E%3Cpath d='M18 16h10v32H18zM31 16h7v32h-7zM41 18l6-2 7 30-6 2z' fill='%23f6f1e9'/%3E%3C/svg%3E">
 
     <!-- Apply saved / system theme before first paint to avoid a flash -->
@@ -74,6 +126,11 @@
     </header>
 
     <main>
+        <noscript>
+            <div class="container" style="padding: 1.5rem 0; color: var(--ink-soft);">
+                <p><strong>Our Digital Library</strong> contains 470+ books curated by İbrahim &amp; Esra. Please enable JavaScript to search, filter, and explore reading insights.</p>
+            </div>
+        </noscript>
         <!-- ============ Insights ============ -->
         <section class="section" id="insights" aria-labelledby="insightsTitle">
             <div class="container">

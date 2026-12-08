@@ -1,0 +1,32 @@
+# Our Digital Library — İbrahim & Esra
+
+> A personal digital library of 470 books (105,703 pages) curated by İbrahim Cevher Kabadayı and Esra. Built with plain HTML, CSS, and JavaScript — no frameworks, no build step, hosted on GitHub Pages at https://library.cevher.net/.
+
+## Overview
+Our Digital Library tracks every book in İbrahim and Esra's home bookshelf, along with page counts, publishers, reading completion dates, personal notes, and reading analytics. The catalogue primarily consists of Turkish and world literature, history, philosophy, psychology, science fiction, and business titles.
+
+## Collection Snapshot
+- **Total books:** 470 (105,703 pages)
+- **Read by İbrahim:** 218 books
+- **Read by Esra:** 109 books
+- **Read together:** 51 books
+- **Most collected authors:** Stefan Zweig, Cengiz Aytmatov, Frank Herbert, Hüseyin Nihal Atsız, Hüseyin Rahmi Gürpınar, J.K. Rowling, Peyami Safa
+
+## Key Features
+- Real-time Turkish-aware, accent-insensitive search by title, author, publisher, or notes
+- Reader filters (All, İbrahim, Esra, Together, Unread) with live counts
+- Sorting by shelf order, recently read, title, author, or page count
+- Annual reading bar chart, top authors breakdown, and recently finished strip
+- Deterministically generated book covers, grid/list layouts, dark mode, and random unread book picker
+
+## URL Structure & Query Parameters
+- [Home](https://library.cevher.net/): Full searchable bookshelf and reading insights
+- Search: `https://library.cevher.net/?q={query}` (e.g. `?q=zweig`)
+- Reader filter: `https://library.cevher.net/?reader=ibrahim|esra|both|unread`
+- Sorting: `https://library.cevher.net/?sort=shelf|recent|title|author|pages-desc|pages-asc`
+- Layout: `https://library.cevher.net/?view=grid|list`
+
+## Data & Source Code
+- [Catalogue Data](https://library.cevher.net/data.js): JavaScript array (`libraryData`) with `title`, `author`, `pages`, `publisher`, `ibrahimRead`, `esraRead`, and `notes`
+- [GitHub Repository](https://github.com/cevherk/library): Open-source MIT-licensed codebase
+- [Sitemap](https://library.cevher.net/sitemap.xml)
