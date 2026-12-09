@@ -4054,7 +4054,7 @@ const libraryData = [
         "author": "MAHFİ EĞİLMEZ",
         "pages": "239",
         "publisher": "kronik kitap",
-        "ibrahimRead": "",
+        "ibrahimRead": "09.12.2026",
         "esraRead": "",
         "notes": "imzalı"
     },
