@@ -3072,8 +3072,8 @@ const libraryData = [
         "title": "YAŞAR NE YAŞAR NE YAŞAMAZ",
         "author": "AZİZ NESİN",
         "pages": "341",
-        "publisher": "",
-        "ibrahimRead": "",
+        "publisher": "NESİN YAYINEVİ",
+        "ibrahimRead": "15.12.2026",
         "esraRead": "",
         "notes": ""
     },
@@ -3081,7 +3081,7 @@ const libraryData = [
         "title": "ZÜBÜK",
         "author": "AZİZ NESİN",
         "pages": "277",
-        "publisher": "",
+        "publisher": "NESİN YAYINEVİ",
         "ibrahimRead": "6.05.2024",
         "esraRead": "",
         "notes": ""
