@@ -4228,5 +4228,14 @@ const libraryData = [
         "ibrahimRead": "",
         "esraRead": "",
         "notes": ""
+    },
+    {
+        "title": "Çocukluğun Soğuk Geceleri",
+        "author": "Tezer Özlü",
+        "pages": "65",
+        "publisher": "YAPI KREDİ YAYINLARI",
+        "ibrahimRead": "16.12.2026",
+        "esraRead": "",
+        "notes": ""
     }
 ];
