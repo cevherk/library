@@ -4198,7 +4198,7 @@ const libraryData = [
         "author": "HECTOR GARCIA",
         "pages": "171",
         "publisher": "indigo kitap",
-        "ibrahimRead": "",
+        "ibrahimRead": "20.12.2026",
         "esraRead": "",
         "notes": ""
     },
