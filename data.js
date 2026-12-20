@@ -4194,7 +4194,7 @@ const libraryData = [
         "notes": ""
     },
     {
-        "title": "IKIGAI",
+        "title": "İKİGAİ",
         "author": "HECTOR GARCIA",
         "pages": "171",
         "publisher": "indigo kitap",
