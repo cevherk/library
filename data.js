@@ -1084,7 +1084,7 @@ const libraryData = [
         "author": "HÜSEYİN NİHAL ATSIZ",
         "pages": "246",
         "publisher": "",
-        "ibrahimRead": "",
+        "ibrahimRead": "Okundu",
         "esraRead": "01.01.2018",
         "notes": ""
     },
@@ -2110,7 +2110,7 @@ const libraryData = [
         "author": "RECAİZADE MAHMUT EKREM",
         "pages": "264",
         "publisher": "",
-        "ibrahimRead": "",
+        "ibrahimRead": "Okundu",
         "esraRead": "24.09.2023",
         "notes": ""
     },
@@ -2731,7 +2731,7 @@ const libraryData = [
         "author": "ALBERT CAMUS",
         "pages": "110",
         "publisher": "",
-        "ibrahimRead": "",
+        "ibrahimRead": "Okundu",
         "esraRead": "1.06.2017",
         "notes": ""
     },
@@ -2740,7 +2740,7 @@ const libraryData = [
         "author": "İLHAMİ ALGÖR",
         "pages": "58",
         "publisher": "",
-        "ibrahimRead": "",
+        "ibrahimRead": "Okundu",
         "esraRead": "17.06.2018",
         "notes": ""
     },
@@ -4180,7 +4180,7 @@ const libraryData = [
         "author": "R. F. KUANG",
         "pages": "303",
         "publisher": "ithaki yayınları",
-        "ibrahimRead": "",
+        "ibrahimRead": "Okundu",
         "esraRead": "",
         "notes": ""
     },
@@ -4235,6 +4235,35 @@ const libraryData = [
         "pages": "65",
         "publisher": "YAPI KREDİ YAYINLARI",
         "ibrahimRead": "16.12.2026",
+        "esraRead": "",
+        "notes": ""
+    }
+    ,
+    {
+        "title": "Geçmişten Gelen - Bütün Şiirleri-1",
+        "author": "Tevfik Fikret",
+        "pages": "528",
+        "publisher": "TÜRKİYE İŞ BANKASI YAYINLARI",
+        "ibrahimRead": "",
+        "esraRead": "",
+        "notes": ""
+    },
+
+    {
+        "title": "Rübâb-ı Şikeste - Kırık Saz - Bütün Şiirleri-2",
+        "author": "Tevfik Fikret",
+        "pages": "528",
+        "publisher": "TÜRKİYE İŞ BANKASI YAYINLARI",
+        "ibrahimRead": "",
+        "esraRead": "",
+        "notes": ""
+    },
+    {
+        "title": "Halûk’un Defteri - Şermîn, Son Şiirler - Bütün Şiirleri- 3",
+        "author": "Tevfik Fikret",
+        "pages": "264",
+        "publisher": "TÜRKİYE İŞ BANKASI YAYINLARI",
+        "ibrahimRead": "",
         "esraRead": "",
         "notes": ""
     }
