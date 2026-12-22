@@ -66,23 +66,83 @@
     </script>
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23b4532a'/%3E%3Cpath d='M18 16h10v32H18zM31 16h7v32h-7zM41 18l6-2 7 30-6 2z' fill='%23f6f1e9'/%3E%3C/svg%3E">
 
-    <!-- Apply saved / system theme before first paint to avoid a flash -->
+    <!-- Apply saved / system theme & mode before first paint to avoid a flash -->
     <script>
         (function () {
             try {
                 var saved = localStorage.getItem('library-theme');
                 var dark = saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
                 document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+                var modeParam = new URLSearchParams(location.search).get('mode');
+                var mode = modeParam === 'efe' || modeParam === 'adult' ? modeParam : localStorage.getItem('library-mode');
+                if (mode === 'efe') document.documentElement.setAttribute('data-mode', 'efe');
             } catch (e) {}
         })();
     </script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&family=Fredoka:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <!-- Toy Story inspired decorative backdrop (visible only in Efe Mode) -->
+    <div class="efe-backdrop" aria-hidden="true">
+        <div class="efe-clouds"></div>
+        <div class="efe-stars"></div>
+
+        <!-- Pixar-style Luxo Ball -->
+        <svg class="efe-toy efe-toy-ball" viewBox="0 0 120 120">
+            <defs>
+                <clipPath id="luxoClip"><circle cx="60" cy="60" r="54"/></clipPath>
+            </defs>
+            <g clip-path="url(#luxoClip)">
+                <circle cx="60" cy="60" r="54" fill="#ffd23f"/>
+                <path d="M-10 46 Q60 22 130 46 L130 74 Q60 50 -10 74 Z" fill="#2185d5"/>
+                <polygon points="60,26 67,46 88,46 71,58 77,78 60,66 43,78 49,58 32,46 53,46" fill="#e94b3c"/>
+                <ellipse cx="40" cy="30" rx="18" ry="10" transform="rotate(-24 40 30)" fill="rgba(255,255,255,0.45)"/>
+            </g>
+            <circle cx="60" cy="60" r="54" fill="none" stroke="rgba(34,28,23,0.12)" stroke-width="3"/>
+        </svg>
+
+        <!-- E-F-E Wooden Toy Blocks -->
+        <svg class="efe-toy efe-toy-blocks" viewBox="0 0 180 130">
+            <g transform="translate(12 48) rotate(-8)">
+                <rect width="54" height="54" rx="10" fill="#ffcf4a" stroke="#e39c17" stroke-width="3"/>
+                <rect x="7" y="7" width="40" height="40" rx="5" fill="#fff6d6"/>
+                <text x="27" y="37" text-anchor="middle" font-family="Fredoka, sans-serif" font-weight="700" font-size="28" fill="#e94b3c">E</text>
+            </g>
+            <g transform="translate(68 58) rotate(5)">
+                <rect width="54" height="54" rx="10" fill="#53c278" stroke="#2c8f4f" stroke-width="3"/>
+                <rect x="7" y="7" width="40" height="40" rx="5" fill="#e9fbef"/>
+                <text x="27" y="37" text-anchor="middle" font-family="Fredoka, sans-serif" font-weight="700" font-size="28" fill="#2185d5">F</text>
+            </g>
+            <g transform="translate(46 8) rotate(4)">
+                <rect width="52" height="52" rx="10" fill="#ef5b4c" stroke="#be3426" stroke-width="3"/>
+                <rect x="7" y="7" width="38" height="38" rx="5" fill="#ffecea"/>
+                <text x="26" y="36" text-anchor="middle" font-family="Fredoka, sans-serif" font-weight="700" font-size="27" fill="#2c8f4f">E</text>
+            </g>
+        </svg>
+
+        <!-- Space Ranger Toy Rocket -->
+        <svg class="efe-toy efe-toy-rocket" viewBox="0 0 120 120">
+            <g transform="rotate(34 60 60)">
+                <path d="M60 12 C76 30 78 58 76 80 L44 80 C42 58 44 30 60 12 Z" fill="#ffffff" stroke="#2c3e50" stroke-width="2.5"/>
+                <path d="M60 12 C69 22 73 32 74 40 L46 40 C47 32 51 22 60 12 Z" fill="#e94b3c"/>
+                <circle cx="60" cy="56" r="10" fill="#7ec8f8" stroke="#2185d5" stroke-width="3"/>
+                <path d="M44 68 L28 86 L45 82 Z" fill="#53c278"/>
+                <path d="M76 68 L92 86 L75 82 Z" fill="#53c278"/>
+                <path d="M51 82 Q60 108 69 82 Q60 94 51 82 Z" fill="#ffd23f"/>
+            </g>
+        </svg>
+
+        <!-- Little Sheriff Star -->
+        <svg class="efe-toy efe-toy-star" viewBox="0 0 80 80">
+            <polygon points="40,6 49,28 73,28 54,42 61,66 40,52 19,66 26,42 7,28 31,28" fill="#ffd23f" stroke="#e39c17" stroke-width="3" stroke-linejoin="round"/>
+            <circle cx="40" cy="38" r="7" fill="#fff5cc"/>
+        </svg>
+    </div>
+
     <a class="skip-link" href="#shelf">Skip to books</a>
 
     <!-- ============ Top bar ============ -->
@@ -93,11 +153,17 @@
                     <rect width="64" height="64" rx="14" />
                     <path d="M18 16h10v32H18zM31 16h7v32h-7zM41 18l6-2 7 30-6 2z" />
                 </svg>
-                <span>Our Library</span>
+                <span id="brandText">Our Library</span>
             </a>
             <div class="topbar-actions">
                 <a class="nav-link" href="#insights">Insights</a>
                 <a class="nav-link" href="#shelf">Shelf</a>
+                <button class="mode-btn" id="efeToggle" type="button" aria-pressed="false" aria-label="Switch to Efe's kids mode">
+                    <svg class="mode-icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+                    </svg>
+                    <span class="mode-label">Efe</span>
+                </button>
                 <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle dark mode">
                     <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
                     <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
@@ -112,12 +178,12 @@
     <!-- ============ Hero ============ -->
     <header class="hero">
         <div class="container">
-            <p class="eyebrow reveal">İbrahim &amp; Esra's bookshelf</p>
-            <h1 class="hero-title reveal">
+            <p class="eyebrow reveal" id="heroEyebrow">İbrahim &amp; Esra's bookshelf</p>
+            <h1 class="hero-title reveal" id="heroTitle">
                 <span id="heroCount">470</span> books.<br>
                 <em>Two readers.</em> One shelf.
             </h1>
-            <p class="hero-lead reveal">A shared journey through pages — every book we own, every date we finished one, and the stories in between.</p>
+            <p class="hero-lead reveal" id="heroLead">A shared journey through pages — every book we own, every date we finished one, and the stories in between.</p>
 
             <div class="stats" id="libraryStats" aria-live="polite">
                 <!-- Stats injected by app.js -->
@@ -231,7 +297,7 @@
 
     <footer class="footer">
         <div class="container footer-inner">
-            <p>Made with <span class="heart" aria-label="love">♥</span> by İbrahim &amp; Esra</p>
+            <p id="footerCredit">Made with <span class="heart" aria-label="love">♥</span> by İbrahim &amp; Esra</p>
             <p class="footer-meta">No frameworks, no build step — just HTML, CSS &amp; JavaScript.</p>
         </div>
     </footer>
@@ -245,6 +311,7 @@
     </dialog>
 
     <script src="data.js"></script>
+    <script src="efe-data.js"></script>
     <script src="app.js" defer></script>
 </body>
 </html>

@@ -1,0 +1,73 @@
+/**
+ * Efe'nin Dijital Kitaplığı — Çocuk Modu Verisi
+ *
+ * Yeni kitap eklemek için aşağıdaki listeye bir obje ekleyin:
+ *
+ *   title      Kitap adı (büyük/küçük harf fark etmez)
+ *   author     Yazar / çizer
+ *   pages      Sayfa sayısı
+ *   publisher  Yayınevi
+ *   ageGroup   Yaş grubu (opsiyonel, örn. "0-3", "3-6", "6+")
+ *   efeRead    Okunma tarihi ("22.12.2026"), sadece yıl ("2026"),
+ *              tarihsiz okunduysa "Okundu", henüz okunmadıysa ""
+ *   readBy     Kiminle okundu (opsiyonel, örn. "İbrahim", "Esra", "Birlikte")
+ *   favorite   Efe'nin favori kitabıysa true, değilse false
+ *   notes      Küçük hatıralar veya notlar
+ */
+const efeLibraryData = [
+    {
+        "title": "PIG THE MONSTER",
+        "author": "AARON BLABEY",
+        "pages": "28",
+        "publisher": "Scholastic",
+        "ageGroup": "0-3",
+        "efeRead": "",
+        "readBy": "",
+        "favorite": true,
+        "notes": "Avustralya'dan hatıra"
+    },
+    {
+        "title": "ANTONİO GİBİ BİRİ",
+        "author": "SUSANNA MATTİANGELİ - MARİACHİARA Dİ GİORGİO",
+        "pages": "32",
+        "publisher": "",
+        "ageGroup": "3-6",
+        "efeRead": "",
+        "readBy": "",
+        "favorite": false,
+        "notes": "Resimli çocuk kitabı"
+    },
+    {
+        "title": "MÜHENDİS MERT",
+        "author": "YASEMİN ŞAHİN",
+        "pages": "44",
+        "publisher": "",
+        "ageGroup": "3-6",
+        "efeRead": "",
+        "readBy": "",
+        "favorite": false,
+        "notes": ""
+    },
+    {
+        "title": "SU ALTI - YER ALTI",
+        "author": "ALEKSANDRA & DANİEL MİZİELİNSKİ",
+        "pages": "112",
+        "publisher": "",
+        "ageGroup": "6+",
+        "efeRead": "",
+        "readBy": "",
+        "favorite": true,
+        "notes": "Büyük boy resimli keşif kitabı"
+    },
+    {
+        "title": "ATLAS",
+        "author": "ALEKSANDRA & DANİEL MİZİELİNSKİ",
+        "pages": "108",
+        "publisher": "",
+        "ageGroup": "6+",
+        "efeRead": "",
+        "readBy": "",
+        "favorite": false,
+        "notes": "Dünya haritaları ve kültürler"
+    }
+];
