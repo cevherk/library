@@ -4266,5 +4266,14 @@ const libraryData = [
         "ibrahimRead": "",
         "esraRead": "",
         "notes": ""
+    },
+    {
+        "title": "Türk Dünyası Kültür Atlası",
+        "author": "Ahmet Yeşiltepe",
+        "pages": "64",
+        "publisher": "ÖTÜKEN ÇOCUK YAYINLARI",
+        "ibrahimRead": "",
+        "esraRead": "",
+        "notes": "Bu atlasla çocuklar; Türk Dünyası’na dair pek çok ayrıntıyı okuyup öğrenecek, merak ettiklerini araştıracak. Yetişkinler ise sahip olduğumuz kültür mirasıyla bir kez daha gurur duyacak."
     }
 ];

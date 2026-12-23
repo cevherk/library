@@ -80,5 +80,38 @@ const efeLibraryData = [
         "readBy": "Esra",
         "favorite": true,
         "notes": "Resimleyen: Pervin Özcan"
+    },
+    {
+        "title": "Türk Dünyası Kültür Atlası",
+        "author": "Ahmet Yeşiltepe",
+        "pages": "64",
+        "publisher": "ÖTÜKEN ÇOCUK YAYINLARI",
+        "ageGroup": "6+",
+        "efeRead": "",
+        "readBy": "",
+        "favorite": false,
+        "notes": "Bu atlasla çocuklar; Türk Dünyası’na dair pek çok ayrıntıyı okuyup öğrenecek, merak ettiklerini araştıracak. Yetişkinler ise sahip olduğumuz kültür mirasıyla bir kez daha gurur duyacak."
+    },
+    {
+        "title": "Ce-eee - Sevgi",
+        "author": "Camilla Reid, Lnsela Parrhenius",
+        "pages": "10",
+        "publisher": "BÜYÜLÜ FENER",
+        "ageGroup": "1-3",
+        "efeRead": "23.12.2026",
+        "readBy": "Esra",
+        "favorite": false,
+        "notes": "Avustralya'dan hatıra"
+    },
+    {
+        "title": "Benim Kedim - İlk Sesli Kitabım",
+        "author": "Marion Billet",
+        "pages": "12",
+        "publisher": "Türkiye İş Bankası Kültür Yayınları",
+        "ageGroup": "0-6",
+        "efeRead": "23.12.2026",
+        "readBy": "Esra",
+        "favorite": false,
+        "notes": "Çevirmen: Esra Kökkılıç"
     }
 ];
