@@ -23,7 +23,7 @@ const efeLibraryData = [
         "ageGroup": "0-3",
         "efeRead": "",
         "readBy": "",
-        "favorite": true,
+        "favorite": false,
         "notes": "Avustralya'dan hatıra"
     },
     {
@@ -56,7 +56,7 @@ const efeLibraryData = [
         "ageGroup": "6+",
         "efeRead": "",
         "readBy": "",
-        "favorite": true,
+        "favorite": false,
         "notes": "Büyük boy resimli keşif kitabı"
     },
     {
@@ -69,5 +69,16 @@ const efeLibraryData = [
         "readBy": "",
         "favorite": false,
         "notes": "Dünya haritaları ve kültürler"
+    },
+    {
+        "title": "Hayvanlar - İlk Kitaplığım",
+        "author": "Güzide Soyak",
+        "pages": "16",
+        "publisher": "Türkiye İş Bankası Kültür Yayınları",
+        "ageGroup": "0-3",
+        "efeRead": "23.12.2026",
+        "readBy": "Esra",
+        "favorite": true,
+        "notes": "Resimleyen: Pervin Özcan"
     }
 ];
