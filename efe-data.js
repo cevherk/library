@@ -113,5 +113,27 @@ const efeLibraryData = [
         "readBy": "Esra",
         "favorite": false,
         "notes": "Çevirmen: Esra Kökkılıç"
+    },
+    {
+        "title": "Kaplancığın Rüyası",
+        "author": "Elsa Klever",
+        "pages": "24",
+        "publisher": "TÜRKİYE İŞ BANKASI KÜLTÜR YAYINLARI",
+        "ageGroup": "3-5",
+        "efeRead": "",
+        "readBy": "",
+        "favorite": false,
+        "notes": "Orijinal Adı: Wenn Kleine Tiger Traumen"
+    },
+    {
+        "title": "Çağlar’ın Tuvalet Eğitimi",
+        "author": "Christian Tielmann",
+        "pages": "24",
+        "publisher": "TÜRKİYE İŞ BANKASI KÜLTÜR YAYINLARI",
+        "ageGroup": "3-5",
+        "efeRead": "",
+        "readBy": "",
+        "favorite": false,
+        "notes": "Çevirmen : Ayşe Kul , Resimleyen : Sabine Kraushaar"
     }
 ];
