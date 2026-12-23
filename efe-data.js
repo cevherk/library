@@ -101,7 +101,7 @@ const efeLibraryData = [
         "efeRead": "23.12.2026",
         "readBy": "Esra",
         "favorite": false,
-        "notes": "Avustralya'dan hatıra"
+        "notes": ""
     },
     {
         "title": "Benim Kedim - İlk Sesli Kitabım",
