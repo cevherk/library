@@ -4275,5 +4275,14 @@ const libraryData = [
         "ibrahimRead": "",
         "esraRead": "",
         "notes": "Bu atlasla çocuklar; Türk Dünyası’na dair pek çok ayrıntıyı okuyup öğrenecek, merak ettiklerini araştıracak. Yetişkinler ise sahip olduğumuz kültür mirasıyla bir kez daha gurur duyacak."
+    },
+    {
+        "title": "Rüya",
+        "author": "Namık Kemal, Ziya Paşa",
+        "pages": "72",
+        "publisher": "Can Yayınları",
+        "ibrahimRead": "",
+        "esraRead": "",
+        "notes": "Edebiyatımızın iki dev ismi Ziya Paşa ve Namık Kemal’in farklı dönemlerde yazdıkları bu iki “rüya” metni, dönemin zor şartlarında ülke için bir çıkış yolu arayan Osmanlı aydınının ütopyalarına dair iki önemli kaynak."
     }
 ];
