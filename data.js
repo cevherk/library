@@ -4293,5 +4293,41 @@ const libraryData = [
         "ibrahimRead": "",
         "esraRead": "",
         "notes": ""
+    },
+    {
+        "title": "Dom Casmurro",
+        "author": "Machado De Assis",
+        "pages": "210",
+        "publisher": "Principis",
+        "ibrahimRead": "",
+        "esraRead": "",
+        "notes": ""
+    },
+    {
+        "title": "Memórias póstumas de Brás Cubas",
+        "author": "Machado De Assis",
+        "pages": "194",
+        "publisher": "Principis",
+        "ibrahimRead": "",
+        "esraRead": "",
+        "notes": ""
+    },
+    {
+        "title": "Constituição em Miúdos I",
+        "author": "Madu Macedo",
+        "pages": "120",
+        "publisher": "Senado Federal",
+        "ibrahimRead": "",
+        "esraRead": "",
+        "notes": ""
+    },
+    {
+        "title": "Constituição em Miúdos II",
+        "author": "Madu Macedo",
+        "pages": "120",
+        "publisher": "Senado Federal",
+        "ibrahimRead": "",
+        "esraRead": "",
+        "notes": ""
     }
 ];
