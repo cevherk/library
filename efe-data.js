@@ -140,11 +140,77 @@ const efeLibraryData = [
         "title": "Dünyanın En Tembel Atı: Rüzgar",
         "author": "Phil Allcock",
         "pages": "32",
-        "publisher": "İndigo Çocuk",
+        "publisher": "İNDİGO ÇOCUK",
         "ageGroup": "0-5",
         "efeRead": "23.12.2026",
         "readBy": "Esra",
         "favorite": false,
         "notes": "Koşmayı sevmeyen tembel at Rüzgar'ın eğlenceli hikâyesi üzerinden çaba göstermenin ve hataları fark etmenin önemini anlatan resimli kitap."
+    },
+    {
+        "title": "Altın Yıldız Yarışması",
+        "author": "Alice Hemming",
+        "pages": "32",
+        "publisher": "İNDİGO ÇOCUK",
+        "ageGroup": "4-7",
+        "efeRead": "",
+        "readBy": "",
+        "favorite": false,
+        "notes": "Resimleyen : Kimberley Scott"
+    },
+    {
+        "title": "Taş Devri Modası",
+        "author": "Rebecca Lisle",
+        "pages": "48",
+        "publisher": "İNDİGO ÇOCUK",
+        "ageGroup": "6-8",
+        "efeRead": "",
+        "readBy": "",
+        "favorite": false,
+        "notes": ""
+    },
+    {
+        "title": "Taş Devri Oyunları",
+        "author": "Rebecca Lisle",
+        "pages": "48",
+        "publisher": "İNDİGO ÇOCUK",
+        "ageGroup": "6-8",
+        "efeRead": "",
+        "readBy": "",
+        "favorite": false,
+        "notes": ""
+    },
+    {
+        "title": "Siyah Beyazlılar Kulübü",
+        "author": "Alice Hemming",
+        "pages": "32",
+        "publisher": "İNDİGO ÇOCUK",
+        "ageGroup": "4-7",
+        "efeRead": "",
+        "readBy": "",
+        "favorite": false,
+        "notes": "Resimleyen : Kimberley Scott"
+    },
+    {
+        "title": "Safari Park’ta Dev Pancar Çılgınlığı",
+        "author": "Cath Jones",
+        "pages": "48",
+        "publisher": "İNDİGO ÇOCUK",
+        "ageGroup": "6-8",
+        "efeRead": "",
+        "readBy": "",
+        "favorite": false,
+        "notes": "Eğlenceli Öykü serisi"
+    },
+    {
+        "title": "Hokus Pokus Diplodokus – Dünyanın İlk Sihirbazı",
+        "author": "Steve Howson",
+        "pages": "32",
+        "publisher": "İNDİGO ÇOCUK",
+        "ageGroup": "3-6",
+        "efeRead": "",
+        "readBy": "",
+        "favorite": false,
+        "notes": ""
     }
 ];
