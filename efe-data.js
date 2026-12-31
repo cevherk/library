@@ -203,7 +203,7 @@ const efeLibraryData = [
         "notes": "Eğlenceli Öykü serisi"
     },
     {
-        "title": "Hokus Pokus Diplodokus – Dünyanın İlk Sihirbazı",
+        "title": "Hokus Pokus Diplodokus - Dünyanın İlk Sihirbazı",
         "author": "Steve Howson",
         "pages": "32",
         "publisher": "İNDİGO ÇOCUK",
@@ -212,5 +212,60 @@ const efeLibraryData = [
         "readBy": "",
         "favorite": false,
         "notes": ""
+    },
+    {
+        "title": "Annem Bir Melek",
+        "author": "Carl Norac",
+        "pages": "24",
+        "publisher": "TÜRKİYE İŞ BANKASI KÜLTÜR YAYINLARI",
+        "ageGroup": "3-6",
+        "efeRead": "",
+        "readBy": "",
+        "favorite": false,
+        "notes": "İlk Okuma Kitaplarım serisi"
+    },
+    {
+        "title": "Mırmır’ın Sihirli Bıyıkları",
+        "author": "",
+        "pages": "32",
+        "publisher": "İNDİGO ÇOCUK",
+        "ageGroup": "3-6",
+        "efeRead": "",
+        "readBy": "",
+        "favorite": false,
+        "notes": ""
+    },
+    {
+        "title": "Yeni Arkadaş",
+        "author": "Ronda Armitage",
+        "pages": "32",
+        "publisher": "TÜRKİYE İŞ BANKASI KÜLTÜR YAYINLARI",
+        "ageGroup": "3-6",
+        "efeRead": "",
+        "readBy": "",
+        "favorite": false,
+        "notes": "İlk Okuma Kitaplarım - Deniz Hikayeleri serisi, Resimleyen : David Armitage"
+    },
+    {
+        "title": "Kahraman Sensin – Masal Diyarı",
+        "author": "Lilly Murray",
+        "pages": "32",
+        "publisher": "İNDİGO ÇOCUK",
+        "ageGroup": "4-7",
+        "efeRead": "",
+        "readBy": "",
+        "favorite": false,
+        "notes": ""
+    },
+    {
+        "title": "Yeni Kütüphaneci",
+        "author": "Alex Willmore, Alison Donald",
+        "pages": "32",
+        "publisher": "İndigo Kitap",
+        "ageGroup": "3-6",
+        "efeRead": "",
+        "readBy": "",
+        "favorite": false,
+        "notes": "Pedagog Onaylı"
     }
 ];
