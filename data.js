@@ -4284,5 +4284,14 @@ const libraryData = [
         "ibrahimRead": "",
         "esraRead": "",
         "notes": "Edebiyatımızın iki dev ismi Ziya Paşa ve Namık Kemal’in farklı dönemlerde yazdıkları bu iki “rüya” metni, dönemin zor şartlarında ülke için bir çıkış yolu arayan Osmanlı aydınının ütopyalarına dair iki önemli kaynak."
+    },
+    {
+        "title": "Bebeğimle Oynuyorum: 0-6 Ay İçin 101 Oyun",
+        "author": "Sinem Özen Canbolat",
+        "pages": "152",
+        "publisher": "Hayy Kitap",
+        "ibrahimRead": "",
+        "esraRead": "",
+        "notes": ""
     }
 ];
