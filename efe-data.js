@@ -186,8 +186,8 @@ const efeLibraryData = [
         "pages": "32",
         "publisher": "İNDİGO ÇOCUK",
         "ageGroup": "4-7",
-        "efeRead": "",
-        "readBy": "",
+        "efeRead": "28.12.2026",
+        "readBy": "Esra",
         "favorite": false,
         "notes": "Resimleyen : Kimberley Scott"
     },
@@ -230,8 +230,8 @@ const efeLibraryData = [
         "pages": "32",
         "publisher": "İNDİGO ÇOCUK",
         "ageGroup": "3-6",
-        "efeRead": "",
-        "readBy": "",
+        "efeRead": "1.1.2027",
+        "readBy": "Esra",
         "favorite": false,
         "notes": ""
     },
